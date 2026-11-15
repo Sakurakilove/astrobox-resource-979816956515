@@ -3,10 +3,12 @@
     "id": "979816956515",
     "restype": "watchface",
     "name": "隐藏应用列表",
-    "description": "连点表盘 5 下（可改 10 下）即可进入隐藏管理，把不想在应用列表里看到的第三方应用收起来，也能一键放回；隐藏/移出后按提示重启一次即生效，**隐藏后的应用仍可从本表盘直达打开**  需购买版本为去除赞助页版本，与试用版本功能完全一致，可酌情考虑。",
+    "description": "连点表盘 5 下（可改 10 下）即可进入隐藏管理，把不想在应用列表里看到的第三方应用收起来，也能一键放回；隐藏/移出后按提示重启一次即生效，**隐藏后的应用仍可从本表盘直达打开**  需购买版本为去除赞助页版本，去除隐藏应用2个数量限制，可酌情考虑。",
     "preview": [
-      "media/28695.png",
-      "media/28699.png"
+      "media/28864.png",
+      "media/28865.png",
+      "media/28866.png",
+      "media/28695.png"
     ],
     "icon": "media/28691.png",
     "cover": "media/28717.jpg",
@@ -20,18 +22,30 @@
   "links": [],
   "downloads": {
     "xmrw6": {
-      "version": "1.0.1",
+      "version": "13.0.0",
       "file_name": "downloads/极简时间Pro.bin",
-      "versionCode": 65537
+      "versionCode": 851968,
+      "updatelogs": [
+        {
+          "version": "13.0.0",
+          "content": "本次更新添加了自定义主题设置，内置七张油画风表盘，可自定义各字体颜色，去除了部分臃肿的文字提示"
+        }
+      ]
     }
   },
   "ext": {
     "enableAstroBoxCreatorFeatures": true,
     "trialDownloads": {
       "xmrw6": {
-        "version": "1.0.2",
+        "version": "1.0.3",
         "file_name": "downloads/trial/极简时间.bin",
-        "versionCode": 65538
+        "versionCode": 65539,
+        "updatelogs": [
+          {
+            "version": "1.0.3",
+            "content": "本次更新添加了自定义主题设置，内置七张油画风表盘，可自定义各字体颜色，去除了部分臃肿的文字提示"
+          }
+        ]
       }
     }
   }
