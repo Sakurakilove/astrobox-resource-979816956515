@@ -22,10 +22,14 @@
   "links": [],
   "downloads": {
     "xmrw6": {
-      "version": "13.0.0",
+      "version": "26.0.0",
       "file_name": "downloads/极简时间Pro.bin",
-      "versionCode": 851968,
+      "versionCode": 1703936,
       "updatelogs": [
+        {
+          "version": "26.0.0",
+          "content": "大幅缩短切换表盘所需时间，优化性能，修复切表盘重启问题"
+        },
         {
           "version": "13.0.0",
           "content": "本次更新添加了自定义主题设置，内置七张油画风表盘，可自定义各字体颜色，去除了部分臃肿的文字提示"
@@ -37,10 +41,14 @@
     "enableAstroBoxCreatorFeatures": true,
     "trialDownloads": {
       "xmrw6": {
-        "version": "1.0.3",
+        "version": "26.0.0",
         "file_name": "downloads/trial/极简时间.bin",
-        "versionCode": 65539,
+        "versionCode": 1703936,
         "updatelogs": [
+          {
+            "version": "26.0.0",
+            "content": "大幅缩短切换表盘所需时间，优化性能，修复切表盘重启问题"
+          },
           {
             "version": "1.0.3",
             "content": "本次更新添加了自定义主题设置，内置七张油画风表盘，可自定义各字体颜色，去除了部分臃肿的文字提示"
